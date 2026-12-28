@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+artifacts/
+*.asar
+*.tar.gz
+linux-arm64-unpacked/
+*.vmwarevm/

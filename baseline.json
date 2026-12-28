@@ -1,0 +1,42 @@
+{
+  "cyxiaos_commit": "137859ba2e4efe22e36841b01b523bb5bc47b2f1",
+  "upstream": {
+    "repository": "https://github.com/deepseek-ai/deepseek-harness.git",
+    "version": "0.4.0-rc.1",
+    "commit": "a27af8b2726eccfcbdbffc1c79b5100248bb81bc",
+    "tree": "432f09ce4b1e2da2c51a6e1c567bf2046d992018"
+  },
+  "patched_tree": "ad0f90b1278c2deeebc2e774940c1e8e049a9207",
+  "files_sha256": {
+    "ports/deepseek-harness/upstream.lock.json": "9ab4510ae9110417f656ef426ed22eaf8f447328b45daf3dd90094e2510228ff",
+    "ports/deepseek-harness/linux-arm64.patch": "a2b0d2d8a16277a51f975618ff9ead5b53b3173a7877cb8b2b8c73fde72e9042",
+    "ports/deepseek-harness/test-arm64.mjs": "cf4d5427c2f9a0c8ccc2c55e523662421387781dc39b30a57e950f122aea3f96",
+    "tools/build_deepseek_arm64.sh": "36d4def223ae3b44a9005ebc5e5fd6b8788724d2043199430cb591fe5027ff5e",
+    "tools/deepseek_harness_port.py": "0714c49a4c934091b842d9968c00b28802295ccaffd2276e065b11bf0d3c52ff",
+    "tools/fusion_deepseek.py": "af17509267cd49ca931c1a2bde6c2b99affc3e202b57ba453d8941378f567024",
+    "tools/fusion_dsh_asar.py": "d42e033cf2f8d11ac44b3eeb38ecc3528835f4c1679600f054727f04149c2459",
+    "tools/cyxia-host-transport.mjs": "cb81647e441e3ed59bf0528886136eda65f1f3864b3c185a05dbb9e982402807",
+    "tools/elf64.py": "3b88aae8100d8232950dee77dc6c96e8f1e7c22e4abfc9a2c982f81d34864e9e",
+    "tools/fusion_electron_workflow.py": "6b48a359aaf90ca4b92fe88ff0b3665ef917413757c89a262a426716edb2f9fa"
+  },
+  "linux_arm64_archive_sha256": "bc7f1af4f86fa64309fbc5b13729d45a3e7a46701be8adaafbd9bda5d22e89f0",
+  "inventory": {
+    "target": "aarch64",
+    "entries": 9328,
+    "bytes": 1235092766,
+    "elf_files": 132,
+    "inventory_sha256": "48c499c13da0c59f6c98968fe544614880f7be8f69405716bd5f5b189ee96d4c"
+  },
+  "desktop_host": {
+    "input_sha256": "bc06c2591170c9279ed7221e2de225ff87a814e225dfa43b8163db1926b9ccc1",
+    "output_sha256": "96ceb697c8365c8f147d159ac9d18093c9c239de1cd025e467eff5090e714f48",
+    "changed": [
+      "dsh/node_modules/@deepseek-ai/dsh-web-app/cordis.patch.yml",
+      "lib/main.js"
+    ],
+    "added": [
+      "lib/cyxia-host-transport.mjs"
+    ],
+    "repacked": 728
+  }
+}
